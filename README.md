@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Harshit Tripathi!
 
-<!--
-**harshittripathiji7978-ai/harshittripathiji7978-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- B.Tech CSE Student at K.R. Mangalam University.
+- Currently learning Python.
+- Interested in Software Development and Technology.
 
-Here are some ideas to get you started:
+## Technical Skills
+- Python (Beginner)
+- Git and GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Education
+- K.R. Mangalam University
+- B.Tech – Computer Science and Engineering
+- First Year
+
+## Projects
+- Python Lab 4
+
+## Connect With Me
+- Email: harshit.tripathiji7978@gmail.com
+- LinkedIn: https://www.linkedin.com/in/harshit-tripathi-795792430/
+- GitHub: https://github.com/harshittripathiji7978-ai
+-
